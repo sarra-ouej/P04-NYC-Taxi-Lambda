@@ -1,0 +1,33 @@
+﻿
+services:
+  hadoop:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: p04-hadoop
+
+    hostname: localhost
+
+    ports:
+      - "9870:9870"
+      - "9000:9000"
+      - "8088:8088"
+      - "8042:8042"
+
+    volumes:
+      - hadoop_namenode:/data/hdfs/namenode
+      - hadoop_datanode:/data/hdfs/datanode
+      - ./core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml
+      - ./hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml
+      - ./mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml
+      - ./yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml
+
+    mem_limit: 2500m
+    cpus: 2.0
+
+    restart: unless-stopped
+volumes:
+  hadoop_namenode:
+  hadoop_datanode:
+

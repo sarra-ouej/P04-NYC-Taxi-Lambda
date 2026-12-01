@@ -1,0 +1,132 @@
+﻿# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# =========================
+# Secrets / credentials
+# =========================
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Runtime databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.wal
+*.shm
+
+# =========================
+# Large real datasets
+# =========================
+data/raw/
+data/processed/
+data/input/
+*.parquet
+
+# =========================
+# Hadoop generated outputs
+# =========================
+output/
+outputs/
+tmp/
+temp/
+
+# =========================
+# Build artifacts
+# =========================
+target/
+dist/
+*.jar
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# =========================
+# Testing artifacts
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Local backups (root)
+# =========================
+/BACKUP_*/
+/backup_final_*/
+
+# =========================
+# Temporary root diagnostics / patches
+# =========================
+/inspect_*.py
+/patch_*.py
+/find_compatible_alert_profiles.py
+/test_alert_state_integration.py
+/test_consumer_alert_bridge.py
+
+# =========================
+# Temporary root test files
+# =========================
+/test_hdfs.txt
+/test_hdfs_download.txt
+/wordcount_input.txt
+
+# =========================
+# Individual backup files
+# =========================
+*.backup
+*.backup_*
+*.bak
+*.bak_*
+*.bak*
+
+# =========================
+# SQLite runtime auxiliary files
+# =========================
+*-wal
+*-shm
+
+# =========================
+# Temporary producer test
+# =========================
+/kafka/producer/gate24_test.csv
+
+# =========================
+# Backup suffixes without extensions
+# =========================
+**/*_backup*
+**/*backup*
+/kafka/producer/producer_backup_before_limit.py
+
+# =========================
+# Obsolete Hadoop Dockerfile
+# =========================
+/docker/hadoop/Dockerfile.txt
